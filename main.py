@@ -1,5 +1,7 @@
-# Cron Job Confessions: writes the one-line excuse (under the
-# 140-character cap) to /output/entry.txt, as the bounty requires.
+# Cron Job Confessions: writes the one-line excuse (120 characters,
+# under the 140-character cap) to /output/entry.txt, as required.
+# The joke: '* * * * *' (every minute) misread as a five-star review,
+# so the agent encored 1,440 times in a day instead of once a month.
 # Standard library only; no network.
 import os
 
